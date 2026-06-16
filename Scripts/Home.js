@@ -1,26 +1,3 @@
-
-        // Initialize particles
-        function createParticles() {
-            const particlesContainer = document.getElementById('particles');
-            const particleCount = 50;
-            
-            for (let i = 0; i < particleCount; i++) {
-                const particle = document.createElement('div');
-                particle.classList.add('particle');
-                
-                // Random size between 2px and 6px
-                const size = Math.random() * 4 + 2;
-                particle.style.width = `${size}px`;
-                particle.style.height = `${size}px`;
-                
-                // Random position
-                particle.style.left = `${Math.random() * 100}%`;
-                particle.style.top = `${Math.random() * 100}%`;
-                
-                particlesContainer.appendChild(particle);
-            }
-        }
-        
         // GSAP Animations
         function initAnimations() {
             // Hero section animations
@@ -29,20 +6,10 @@
             gsap.to('.hero-description', { opacity: 1, y: 0, duration: 0.8, delay: 0.6 });
             gsap.to('.hero-cta', { opacity: 1, y: 0, duration: 0.8, delay: 0.8 });
             gsap.to('.hero-cta-secondary', { opacity: 1, y: 0, duration: 0.8, delay: 0.95 });
-            gsap.to('.hero-trust-item', { opacity: 1, y: 0, duration: 0.8, delay: 1.1 });
+            gsap.to('.hero-brand-words', { opacity: 1, y: 0, duration: 0.8, delay: 1.05 });
+            gsap.to('.hero-trust-item', { opacity: 1, y: 0, duration: 0.8, delay: 1.2 });
             gsap.to('.hero-panel', { opacity: 1, y: 0, duration: 0.9, delay: 0.7 });
-            
-            // Animate particles
-            gsap.to('.particle', {
-                y: -100,
-                duration: 10,
-                ease: 'none',
-                repeat: -1,
-                yoyo: true,
-                stagger: 0.1,
-                yoyoEase: true
-            });
-            
+
             // Services section animations
             gsap.registerPlugin(ScrollTrigger);
             gsap.utils.toArray('.service-card').forEach((card, i) => {
@@ -57,6 +24,40 @@
                     duration: 0.8,
                     delay: i * 0.1
                 });
+            });
+
+            gsap.utils.toArray('.benefit-card').forEach((card, i) => {
+                gsap.fromTo(card,
+                    { opacity: 0, y: 30 },
+                    {
+                        scrollTrigger: {
+                            trigger: card,
+                            start: 'top bottom-=100',
+                            toggleActions: 'play none none none'
+                        },
+                        opacity: 1,
+                        y: 0,
+                        duration: 0.7,
+                        delay: i * 0.06
+                    }
+                );
+            });
+
+            gsap.utils.toArray('.stat-card').forEach((card, i) => {
+                gsap.fromTo(card,
+                    { opacity: 0, y: 24 },
+                    {
+                        scrollTrigger: {
+                            trigger: card,
+                            start: 'top bottom-=80',
+                            toggleActions: 'play none none none'
+                        },
+                        opacity: 1,
+                        y: 0,
+                        duration: 0.65,
+                        delay: i * 0.08
+                    }
+                );
             });
         }
 
@@ -212,7 +213,6 @@ gsap.set('.demo-metric', { opacity: 0, y: 20 });
         
         // Initialize everything when DOM is loaded
         document.addEventListener('DOMContentLoaded', () => {
-            createParticles();
             initAnimations();
             initCursor();
             initNavbar();

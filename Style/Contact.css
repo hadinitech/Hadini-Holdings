@@ -271,18 +271,6 @@ body.menu-open {
     transform: translateY(20px);
 }
 
-.contact-hero-kicker::before,
-.contact-hero-kicker::after {
-    content: '';
-    width: 28px;
-    height: 1px;
-    background: linear-gradient(90deg, rgba(100, 255, 218, 0.12), rgba(100, 255, 218, 0.78));
-}
-
-.contact-hero-kicker::after {
-    background: linear-gradient(90deg, rgba(100, 255, 218, 0.78), rgba(100, 255, 218, 0.12));
-}
-
 .contact-hero h1 {
     font-size: clamp(3rem, 9vw, 5.4rem);
     font-weight: 800;
@@ -504,16 +492,16 @@ body.menu-open {
     display: inline-flex;
     align-items: center;
     gap: 0.85rem;
-    background: linear-gradient(135deg, #1aa6d1, #5de7df);
-    color: #062033;
-    border: 0;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid rgba(100, 255, 218, 0.75);
     padding: 1rem 1.85rem;
     border-radius: 999px;
     cursor: pointer;
     font-size: 1rem;
     font-weight: 700;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
-    box-shadow: 0 18px 34px rgba(29, 167, 204, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+    box-shadow: none;
 }
 
 .form-submit svg {
@@ -534,8 +522,9 @@ body.menu-open {
 
 .form-submit:hover {
     transform: translateY(-2px);
-    filter: brightness(1.05);
-    box-shadow: 0 20px 38px rgba(29, 167, 204, 0.38);
+    background: rgba(100, 255, 218, 0.08);
+    border-color: var(--accent);
+    box-shadow: 0 14px 30px rgba(100, 255, 218, 0.12);
 }
 
 .form-status {
@@ -574,18 +563,6 @@ body.menu-open {
     font-weight: 700;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-}
-
-.social-kicker::before,
-.social-kicker::after {
-    content: '';
-    width: 38px;
-    height: 1px;
-    background: linear-gradient(90deg, rgba(100, 255, 218, 0.12), rgba(100, 255, 218, 0.78));
-}
-
-.social-kicker::after {
-    background: linear-gradient(90deg, rgba(100, 255, 218, 0.78), rgba(100, 255, 218, 0.12));
 }
 
 .social-header h2 {
