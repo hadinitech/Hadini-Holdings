@@ -6,9 +6,6 @@
             gsap.to('.hero-description', { opacity: 1, y: 0, duration: 0.8, delay: 0.6 });
             gsap.to('.hero-cta', { opacity: 1, y: 0, duration: 0.8, delay: 0.8 });
             gsap.to('.hero-cta-secondary', { opacity: 1, y: 0, duration: 0.8, delay: 0.95 });
-            gsap.to('.hero-brand-words', { opacity: 1, y: 0, duration: 0.8, delay: 1.05 });
-            gsap.to('.hero-trust-item', { opacity: 1, y: 0, duration: 0.8, delay: 1.2 });
-            gsap.to('.hero-panel', { opacity: 1, y: 0, duration: 0.9, delay: 0.7 });
 
             // Services section animations
             gsap.registerPlugin(ScrollTrigger);

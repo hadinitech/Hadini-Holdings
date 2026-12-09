@@ -21,25 +21,26 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
     <link rel="stylesheet" href="../Style/Blog.css">
+    <link rel="stylesheet" href="../Style/Site.css">
 </head>
 <body>
     <div class="cursor"></div>
     <div class="cursor-dot"></div>
 
-    <nav id="navbar">
+    <nav id="navbar" aria-label="Main navigation">
         <div class="container">
-            <div class="mobile-menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <button class="mobile-menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
             <a href="../index.html" class="logo">
                 <img src="../images/LOGO.png" alt="Hadini Holdings logo">
             </a>
-            <div class="nav-container">
+            <div class="nav-container" id="primary-navigation">
                 <ul class="nav-links">
                     <li><a href="../About.html">About</a></li>
-                    <li><a href="../Products.html">Products</a></li>
+                    <li><a href="../Portfolio.html">Projects</a></li>
                     <li><a href="index.html" class="active">Blog</a></li>
                     <li><a href="../Contact.html">Contact</a></li>
                 </ul>
@@ -53,27 +54,13 @@
     <section class="blog-hero">
         <div class="container">
             <div class="blog-hero-content">
+                <p class="site-hero-kicker">Insights for Growth</p>
                 <h1 class="blog-title">Insights on Automation, SaaS, and Business Growth</h1>
                 <p class="blog-description">Helping businesses understand how technology can eliminate inefficiencies, improve operations, and create sustainable growth.</p>
                 <div class="blog-actions">
                     <a href="#featured-insight" class="cta-button">Read Featured Insight</a>
                     <a href="../Contact.html" class="ghost-button">Talk To Hadini</a>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="blog-topics-section">
-        <div class="container">
-            <div class="blog-topics">
-                <span class="tag">Automation</span>
-                <span class="tag">SaaS</span>
-                <span class="tag">Operations</span>
-                <span class="tag">Digital Transformation</span>
-                <span class="tag">Business Systems</span>
-                <span class="tag">Productivity</span>
-                <span class="tag">Business Growth</span>
-                <span class="tag">Technology Strategy</span>
             </div>
         </div>
     </section>
@@ -236,7 +223,6 @@
                     <h3>Quick Links</h3>
                     <ul class="footer-links">
                         <li><a href="../index.html">Home</a></li>
-                        <li><a href="../Products.html">Products</a></li>
                         <li><a href="../About.html">About</a></li>
                         <li><a href="index.html">Blog</a></li>
                         <li><a href="../Contact.html">Contact</a></li>
@@ -255,12 +241,7 @@
         </div>
     </footer>
 
-    <a class="whatsapp-float" href="https://wa.me/message/VPDQFUCIOVRKC1" target="_blank" rel="noopener noreferrer" aria-label="Chat with Hadini Holdings on WhatsApp">
-        <svg viewBox="0 0 32 32" aria-hidden="true">
-            <path fill="currentColor" d="M19.11 17.34c-.29-.14-1.69-.83-1.95-.92-.26-.1-.45-.14-.64.14-.19.29-.73.92-.89 1.11-.17.19-.33.21-.62.07-.29-.14-1.2-.44-2.29-1.4-.85-.76-1.43-1.69-1.6-1.97-.17-.29-.02-.44.12-.58.13-.13.29-.33.43-.5.14-.17.19-.29.29-.48.09-.19.05-.36-.02-.5-.07-.14-.64-1.54-.88-2.11-.23-.55-.47-.48-.64-.49h-.55c-.19 0-.5.07-.76.36-.26.29-1 1-.99 2.44 0 1.44 1.04 2.84 1.19 3.03.14.19 2.04 3.11 5.03 4.36.71.31 1.27.49 1.7.62.71.23 1.36.2 1.87.12.57-.08 1.69-.69 1.93-1.35.24-.67.24-1.24.17-1.35-.07-.12-.26-.19-.55-.33M16.14 27h-.01a10.7 10.7 0 0 1-5.45-1.49l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.73 10.73 0 1 1 9.08 5.01m9.13-19.78A12.79 12.79 0 0 0 16.15 3.5C9.1 3.5 3.37 9.24 3.36 16.29c0 2.26.59 4.46 1.72 6.4L3.25 29.5l6.98-1.83a12.75 12.75 0 0 0 5.91 1.51h.01c7.04 0 12.78-5.73 12.79-12.79a12.7 12.7 0 0 0-3.67-9.17"/>
-        </svg>
-        <span>WhatsApp</span>
-    </a>
+
 
     <script>
         gsap.registerPlugin(ScrollTrigger);

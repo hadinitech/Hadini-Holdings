@@ -186,7 +186,6 @@ nav.scrolled {
     padding: 3rem 0 4rem;
 }
 
-.blog-topics-section,
 .featured-insight-section {
     padding: 0 0 2.5rem;
 }
@@ -241,11 +240,7 @@ nav.scrolled {
     max-width: 880px;
 }
 
-.blog-topics {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.8rem;
-}
+
 
 .featured-insight-card {
     display: grid;
@@ -791,40 +786,6 @@ footer {
     opacity: 0;
 }
 
-.whatsapp-float {
-    position: fixed;
-    right: 1.5rem;
-    bottom: 1.5rem;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.7rem;
-    padding: 0.95rem 1.25rem;
-    border-radius: 999px;
-    background: rgba(7, 17, 31, 0.78);
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: 700;
-    border: 1px solid rgba(255, 255, 255, 0.45);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.28);
-    z-index: 998;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background 0.3s ease;
-}
-
-.whatsapp-float svg {
-    width: 24px;
-    height: 24px;
-    flex-shrink: 0;
-}
-
-.whatsapp-float:hover {
-    transform: translateY(-4px);
-    background: rgba(8, 24, 46, 0.92);
-    border-color: rgba(100, 255, 218, 0.8);
-    box-shadow: 0 22px 40px rgba(0, 0, 0, 0.34);
-}
-
 body.menu-open {
     overflow: hidden;
 }
@@ -922,15 +883,6 @@ body.menu-open {
         flex-direction: column;
     }
 
-    .whatsapp-float {
-        right: 1rem;
-        bottom: 1rem;
-        padding: 0.85rem 1rem;
-    }
-
-    .whatsapp-float span {
-        display: none;
-    }
 }
 
 @media (max-width: 480px) {
